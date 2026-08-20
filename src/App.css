@@ -1,0 +1,434 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+  margin: 0;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #312e81,
+    #581c87,
+    #831843
+  );
+  font-family: Arial, sans-serif;
+  color: white;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  text-align: center;
+}
+
+.red {
+  color: #e11d48;
+  font-weight: 700;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 20px;
+
+  background-color: #ede9fe;
+}
+
+nav a {
+  color: #4c1d95;
+  text-decoration: none;
+
+  padding: 5px 0;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #7c3aed;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+form {
+  width: 350px;
+  max-width: calc(100% - 40px);
+
+  margin: 50px auto;
+  padding: 25px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    135deg,
+    #312e81,
+    #4c1d95
+  );
+
+  border-radius: 12px;
+  border: 1px solid #7c3aed;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+form label {
+  display: block;
+
+  margin-bottom: 5px;
+
+  text-align: left;
+
+  color: #f5d0fe;
+  font-weight: bold;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+form input {
+  width: 100%;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #f1f5f9;
+  color: #1e1b4b;
+
+  outline: none;
+}
+
+form input:focus {
+  border: 2px solid #8b5cf6;
+}
+
+form button {
+  width: 100%;
+
+  padding: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #ec4899,
+    #8b5cf6
+  );
+
+  color: white;
+
+  border: none;
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.error {
+  color: #fda4af;
+  text-align: left;
+  font-size: 13px;
+}
+
+
+/* =========================
+   CONTACT LIST TITLE
+========================= */
+
+#root > div > h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+
+  color: white;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+.contactList_input {
+  width: 300px;
+  max-width: calc(100% - 40px);
+
+  padding: 11px 14px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+
+  background-color: #ffffff;
+  color: #1e1b4b;
+
+  outline: none;
+
+  margin-bottom: 20px;
+}
+
+.contactList_input::placeholder {
+  color: #64748b;
+}
+
+.contactList_input:focus {
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+
+/* =========================
+   SHOW FAVORITES
+========================= */
+
+input[type="text"] + button {
+  padding: 11px 16px;
+
+  margin-left: 5px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(
+    90deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+input[type="text"] + button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+
+/* =========================
+   CONTACT CARDS
+========================= */
+
+.contact-card {
+  width: 90%;
+  max-width: 700px;
+
+  margin: 20px auto;
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background-color: #ffffff;
+
+  color: #1e1b4b;
+
+  border-radius: 14px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 6px 20px rgba(15, 23, 42, 0.18);
+
+  text-align: center;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.22);
+}
+
+
+/* =========================
+   CARD HEADING
+========================= */
+
+.contact-card h2 {
+  margin: 0 0 15px;
+
+  color: #1e1b4b;
+
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.contact-card p {
+  margin: 8px 0;
+
+  color: #475569;
+
+  font-size: 15px;
+}
+
+
+/* =========================
+   VIEW DETAILS + EDIT
+========================= */
+
+.contact-card a {
+  display: inline-block;
+
+  padding: 9px 16px;
+
+  margin-top: 15px;
+  margin-right: 8px;
+
+  background-color: #7c3aed;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 7px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: 0.2s ease;
+}
+
+.contact-card a:hover {
+  background-color: #6d28d9;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   DELETE
+========================= */
+
+.contact-card > button {
+  padding: 9px 16px;
+
+  margin-top: 15px;
+
+  background-color: #e11d48;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: 0.2s ease;
+}
+
+.contact-card > button:hover {
+  background-color: #be123c;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   FAVORITE STAR
+========================= */
+
+.contact-card h2 button {
+  padding: 0;
+
+  margin: 0 0 0 8px;
+
+  background: transparent;
+
+  color: #f59e0b;
+
+  border: none;
+
+  font-size: 22px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  nav {
+    gap: 20px;
+    padding: 12px 15px;
+  }
+
+  nav a {
+    padding: 5px 0;
+  }
+
+  form {
+    margin: 30px auto;
+  }
+
+  .contactList_input {
+    width: calc(100% - 30px);
+
+    margin-bottom: 10px;
+  }
+
+  input[type="text"] + button {
+    margin-left: 0;
+    margin-bottom: 15px;
+  }
+
+  .contact-card {
+    width: calc(100% - 30px);
+
+    margin: 15px auto;
+
+    padding: 20px;
+  }
+
+  .contact-card h2 {
+    font-size: 20px;
+  }
+
+  .contact-card a,
+  .contact-card > button {
+    margin-top: 10px;
+  }
+}
